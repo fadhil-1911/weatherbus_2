@@ -14,7 +14,7 @@ public:
 
 private:
     static constexpr uint16_t TCP_PORT = 3333;
-    static constexpr uint8_t WIFI_CHANNEL = 1;
+    static constexpr uint8_t WIFI_CHANNEL = 6;
 
     const char* apSSID = "WeatherBus-Debug";
     const char* apPassword = "WB2Debug";

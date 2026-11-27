@@ -10,7 +10,7 @@
 #undef Serial
 
 // Wi-Fi mode selection
-static constexpr bool USE_AP_MODE = false;
+static constexpr bool USE_AP_MODE = true;
 
 // Existing AP configuration
 const char* apSSID = "WeatherBus-Debug";
